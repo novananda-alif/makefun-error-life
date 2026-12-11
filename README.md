@@ -1,1 +1,2 @@
-# makefun-error-life
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun) [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/novananda-alif/makefun-error-life/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/novananda-alif/makefun-error-life/reward.svg)](https://make.fun)
+# error-life
